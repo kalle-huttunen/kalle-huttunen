@@ -26,7 +26,7 @@ React · TypeScript · Tailwind CSS · Supabase PostgreSQL · Deno
 
 ### [Hobby Events](https://github.com/kalle-huttunen/hobby-events-public)
 
-Multi-country hobby event aggregation pipeline across 1,340+ YAML-configured sources. Routes API, iCal, and HTML sources through a cost-tiered extraction cascade (JSON-LD, CSS templates, pattern auto-detection, and Claude Haiku fallback) before country-aware normalization, geocoding, deduplication, and PostGIS storage.
+Multi-country hobby event aggregation pipeline across 1,340+ YAML-configured sources. Routes API and iCal feeds to deterministic parsers and HTML pages through a cost-tiered extraction cascade (JSON-LD, CSS templates, pattern auto-detection, and Claude Haiku fallback), followed by country-aware normalization, geocoding, deduplication, and PostGIS storage.
 
 Python · Playwright · Claude Haiku · PostgreSQL · PostGIS
 
