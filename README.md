@@ -40,6 +40,14 @@ Python · FastAPI · PostgreSQL · React · TypeScript
 
 <a href="https://github.com/kalle-huttunen/trading-tool-public"><img src="images/trading-tool-dashboard.png" alt="Trading Tool portfolio dashboard with equity curve and four ETF strategy cards" width="720"></a>
 
+### [DepotGrid](https://github.com/kalle-huttunen/depotgrid-public)
+
+Cloud-native digital game storefront, content-addressed binary distribution depot (`depotctl`), double-entry commerce ledger, and progressive Kubernetes delivery platform. Pull-based Flux GitOps reconciles Cosign-signed distroless digests enforced by Kyverno, FastCDC delta chunks stream directly against object storage outside the cluster ingress, double-entry PostgreSQL ledgers pair with transactional NATS JetStream outboxes, and OpenTelemetry burn-rate SLO gates drive automatic Argo Rollouts and Envoy Gateway rollbacks. Reference architecture, runnable locally on `k3d` Kubernetes and Docker Compose.
+
+Go · Connect-RPC · PostgreSQL · NATS JetStream · React · Kubernetes · Flux · OpenTelemetry
+
+<a href="https://github.com/kalle-huttunen/depotgrid-public"><img src="images/depotgrid-architecture.svg" alt="DepotGrid five-pillar runtime architecture and closed-loop GitOps and SLO delivery workflow" width="720"></a>
+
 ### [chatbot-widget](https://github.com/kalle-huttunen/chatbot-widget)
 
 Dependency-free chat widget for a website. Plain JavaScript and CSS in the browser, one PHP file that talks to the OpenAI API so the key stays on the server, and optional HubSpot lead capture. English and Finnish. MIT licensed.
